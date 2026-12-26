@@ -1,0 +1,23 @@
+"""Entry point for The Little Prince: Beyond the Six Planets."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+# Ensure package imports resolve cleanly when launched directly from any working directory
+PROJECT_ROOT = Path(__file__).resolve().parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.game import Game  # noqa: E402
+
+
+def main() -> None:
+    """Launch the game."""
+    game = Game(main_menu=True)
+    game.run()
+
+
+if __name__ == "__main__":
+    main()

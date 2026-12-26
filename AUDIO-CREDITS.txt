@@ -1,0 +1,32 @@
+THE LITTLE PRINCE  /  BEYOND THE SIX PLANETS
+Voice, sound and music credits
+
+SPOKEN DIALOGUE
+
+Microsoft Windows Speech API (SAPI) provides speech synthesis. The game
+uses SAPI.SpVoice to read the original adaptation in data/dialogue.json.
+The installed voices vary by PC. Character pitch, rate and voice choices
+are set in src/voice.py. Press V to turn speech on or off during play.
+
+Microsoft's SpVoice documentation
+https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ee125075(v=vs.85)
+
+MUSIC AND SOUND EFFECTS
+
+The game creates its own music and 15 effects in src/audio.py. For
+example, the checkpoint sound rises from 523.25 Hz to 783.99 Hz. Each
+planet has a looping score. This release contains no downloaded songs,
+recorded voice lines or sound packs.
+
+Playback uses pygame.mixer and its SDL_mixer backend. The links below
+credit the maintainers of the software used to play the generated audio.
+
+Pygame contributors
+https://github.com/pygame/pygame
+https://www.pygame.org/docs/ref/mixer.html
+
+SDL_mixer contributors
+https://github.com/libsdl-org/SDL_mixer
+
+If you add your own recordings to assets/sounds or assets/music, add the
+creator, original URL and license of each recording to this file.
